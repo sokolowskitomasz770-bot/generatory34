@@ -1,0 +1,18 @@
+name: SkyGeneratory
+version: '2.0'
+main: pl.generatory.GeneratoryPlugin
+api-version: '1.21'
+softdepend: [Vault]
+commands:
+  ageneratory:
+    description: Panel administratora generatorów
+    aliases: [ag]
+    permission: generatory.admin
+  ustawienia:
+    description: Ustawienia generatorów gracza
+  sprzedaj:
+    description: Sprzedaje wszystkie dropy z generatorów z ekwipunku
+permissions:
+  generatory.admin:
+    description: Zarządzanie generatorami
+    default: op

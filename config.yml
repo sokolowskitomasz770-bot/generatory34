@@ -1,0 +1,15 @@
+# Maksymalna liczba blokow ustawianych naraz (rozdzka / komenda)
+max-blocks: 100000
+# true = po zaznaczeniu 2. punktu (PPM) generatory staja od razu (na wybranym typie)
+auto-fill: true
+# true = nie nadpisuje blokow, stawia tylko w powietrzu
+fill-only-air: false
+# true = generator dziala nawet na terenie chronionym (np. spawn z WorldGuard)
+ignore-protection: true
+# Domyslne ustawienia nowych graczy (komenda /ustawienia)
+defaults:
+  autopickup: true
+  autosell: false
+  sell-when-full: false
+  messages: true
+  sounds: true

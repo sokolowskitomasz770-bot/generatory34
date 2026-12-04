@@ -1,0 +1,56 @@
+# name uzywa kolorow &  (np. &8, &b)
+generators:
+  kamien:
+    name: "&7Kamień"
+    block: STONE
+    placeholder: BEDROCK
+    drop: COBBLESTONE
+    amount: 1
+    respawn: 3
+    price: 0.5
+    sellable: true
+  wegiel:
+    name: "&8Węgiel"
+    block: COAL_ORE
+    placeholder: BEDROCK
+    drop: COAL
+    amount: 1
+    respawn: 5
+    price: 2.0
+    sellable: true
+  zelazo:
+    name: "&fŻelazo"
+    block: IRON_ORE
+    placeholder: BEDROCK
+    drop: IRON_INGOT
+    amount: 1
+    respawn: 8
+    price: 5.0
+    sellable: true
+  zloto:
+    name: "&6Złoto"
+    block: GOLD_ORE
+    placeholder: BEDROCK
+    drop: GOLD_INGOT
+    amount: 1
+    respawn: 10
+    price: 10.0
+    sellable: true
+  diament:
+    name: "&bDiament"
+    block: DIAMOND_ORE
+    placeholder: BEDROCK
+    drop: DIAMOND
+    amount: 1
+    respawn: 15
+    price: 25.0
+    sellable: true
+  emerald:
+    name: "&aEmerald"
+    block: EMERALD_ORE
+    placeholder: BEDROCK
+    drop: EMERALD
+    amount: 1
+    respawn: 20
+    price: 40.0
+    sellable: true
